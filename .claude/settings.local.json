@@ -1,0 +1,35 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:www.pixel-beads.com)",
+      "WebFetch(domain:www.doudougongfang.com)",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "WebFetch(domain:blog.csdn.net)",
+      "WebFetch(domain:surma.dev)",
+      "WebFetch(domain:hiivelabs.com)",
+      "WebFetch(domain:culorijs.org)",
+      "WebFetch(domain:webfem.com)",
+      "WebFetch(domain:leobeads.xyz)",
+      "WebFetch(domain:aidoucang.cn)",
+      "Bash(curl -sL \"https://api.github.com/repos/Zippland/perler-beads/contents/src/app\")",
+      "Bash(python3 -c \"import sys,json; data=json.load\\(sys.stdin\\); [print\\(f[''name'']\\) for f in data]\")",
+      "WebFetch(domain:perlerbeads.zippland.com)",
+      "Bash(curl -sL \"https://raw.githubusercontent.com/Zippland/perler-beads/master/src/app/colorSystemMapping.json\")",
+      "Bash(curl -sL \"https://raw.githubusercontent.com/Zippland/perler-beads/master/src/app/colorSystemMapping.json\" -o \"/f/拼豆/mard_color_mapping_raw.json\")",
+      "Bash(python3 -c \":*)",
+      "WebFetch(domain:www.douban.com)",
+      "Bash(npm create vite@latest . -- --template react-ts)",
+      "Bash(npx --yes create-vite@latest tmp_scaffold --template react-ts)",
+      "Bash(npm install pica culori)",
+      "Bash(npm install -D tailwindcss @tailwindcss/vite @types/pica)",
+      "Bash(npx tsc --noEmit)",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(npx vite --port 5173 --host)",
+      "Bash(node -e \":*)",
+      "Bash(npm run build)",
+      "Bash(netstat -ano)",
+      "Bash(taskkill //PID 30036 //F)"
+    ]
+  }
+}
